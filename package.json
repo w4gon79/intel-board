@@ -33,7 +33,7 @@
     "pdfkit": "^0.18.0",
     "playwright": "^1.59.1",
     "uuid": "^14.0.0",
-    "ws": "^8.22.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@electron-toolkit/eslint-config-prettier": "^3.0.0",
